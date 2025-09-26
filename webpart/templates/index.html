@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doortoeuus admin dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style/mainstyle.css') }}">
+</head>
+<body>
+    <div id="sigin_form_container" class="sigin_form-container __enable">
+        <div class="sigin_form">
+            <h1>Введите ключ доступа</h1>
+            <h2>Секретный ключ выдан в личном чате с telegram ботом.</h2>
+            <input id="secret_key_input" type="text" placeholder="XXXXXXXX-XXXXXXXX-XXXXXXXX">
+            <div style="width: 100%;">
+                <h3 class="secret_key_warning">Осталось попыток: <span id="secret_key_warning_span">2</span></h3>
+            </div>
+            <button id="secret_key_button">Продолжить</button>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="navbar">
+            <div class="navbar-container">
+                <h1>Данных нет...</h1>
+                <!-- <div class="nav-button">База данных</div>
+                <div class="nav-button">База данных</div>
+                <div class="nav-button">База данных</div>
+                <div class="nav-button">База данных</div>
+                <div class="nav-button">База данных</div> -->
+            </div>
+        </div>
+        <header>
+            <div class="logo-side">
+                <h1>Doortoeuus</h1>
+                <h2>ADMIN DASHBOARD</h2>
+            </div>
+            
+        </header>
+    </div>
+
+    <script src="{{ url_for('static', filename='scripts/connection.js') }}"></script>
+</body>
+</html>
